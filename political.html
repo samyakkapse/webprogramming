@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Politics | The Daily Pulse Full-Width</title>
+    <style>
+        :root {
+            --gov-blue: #0a3d62;
+            --alert-red: #b33939;
+            --bg-light: #f9f9f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: var(--bg-light);
+            width: 100%;
+        }
+
+        /* Full-Width Top Bar */
+        .politics-nav {
+            background: var(--gov-blue);
+            color: white;
+            padding: 20px 2%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .politics-nav div a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            font-family: Arial, sans-serif;
+        }
+
+        /* 3-Column Fluid Grid */
+        .full-wrapper {
+            display: grid;
+            /* 1 part tracker, 3 parts main news, 1 part polling */
+            grid-template-columns: 1fr 3fr 1fr;
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        /* Column 1: Legislative Tracker */
+        .tracker {
+            background: #fff;
+            padding: 30px;
+            border-right: 1px solid #ddd;
+        }
+
+        .tracker h3 {
+            border-bottom: 2px solid var(--gov-blue);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-family: Arial, sans-serif;
+        }
+
+        .status-pill {
+            display: inline-block;
+            padding: 4px 10px;
+            background: #eee;
+            font-size: 0.75rem;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            border-radius: 3px;
+            margin-bottom: 8px;
+        }
+
+        /* Column 2: Main Editorial (Fluid Center) */
+        .main-story {
+            background: white;
+            padding: 40px;
+        }
+
+        .main-story img {
+            width: 100%;
+            height: 55vh;
+            object-fit: cover;
+            border-bottom: 8px solid var(--gov-blue);
+        }
+
+        .main-story h1 {
+            font-size: 4rem;
+            line-height: 1.1;
+            margin: 30px 0;
+            color: #111;
+        }
+
+        .main-story p {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        /* Column 3: Polling Data */
+        .polling-box {
+            background: #fff;
+            padding: 30px;
+            border-left: 1px solid #ddd;
+        }
+
+        .polling-box h3 {
+            border-bottom: 2px solid var(--alert-red);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-family: Arial, sans-serif;
+        }
+
+        .poll-bar-wrap { margin-bottom: 25px; }
+
+        .poll-label { 
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem; 
+            display: flex; 
+            justify-content: space-between; 
+            margin-bottom: 8px;
+        }
+
+        .bar-container {
+            height: 15px;
+            background: #eee;
+        }
+
+        .bar-fill {
+            height: 100%;
+            background: var(--gov-blue);
+        }
+
+        .bill-item {
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="politics-nav">
+        <h2 style="font-family: Arial;">THE DAILY PULSE | POLITICS</h2>
+        <div>
+            <a href="index.html">Home</a>
+            
+        </div>
+    </header>
+
+    
+
+    <div class="full-wrapper">
+        <aside class="tracker">
+            <h3>Senate Watch</h3>
+            <div class="bill-item">
+                <span class="status-pill">PASSED</span>
+                <p><strong>HR-901:</strong> Tech Anti-Monopoly Act</p>
+            </div>
+            <div class="bill-item">
+                <span class="status-pill" style="background:var(--alert-red); color:white;">VETOED</span>
+                <p><strong>SB-44:</strong> Corporate Tax Amendment</p>
+            </div>
+            <div class="bill-item">
+                <span class="status-pill" style="background:#f39c12; color:white;">FLOOR DEBATE</span>
+                <p><strong>HR-112:</strong> National Healthcare Expansion</p>
+            </div>
+        </aside>
+
+        <main class="main-story">
+            <article>
+                <img src="https://images.unsplash.com/photo-1501290741922-b56c0d0884af?q=80&w=1600&auto=format&fit=crop" alt="Supreme Court">
+                <h1>High Court Limits Agency Power in Groundbreaking Privacy Ruling</h1>
+                <p>WASHINGTON — In a move that surprised both sides of the aisle, the Supreme Court ruled 6-3 that digital metadata is protected under the Fourth Amendment, significantly altering how federal law enforcement conducts cyber investigations.</p>
+                <p>The decision, authored by the Chief Justice, emphasizes that "the digital age requires a robust interpretation of the right to be secure in one’s papers and effects."</p>
+                <hr>
+                <div style="margin-top: 30px;">
+                    <h2>Related: What this means for tech giants</h2>
+                    <p style="font-size: 1.1rem;">Industry leaders suggest that the ruling will force a total overhaul of data collection protocols by the end of 2026...</p>
+                </div>
+            </article>
+        </main>
+
+        <aside class="polling-box">
+            <h3>2026 Favorability</h3>
+            <p style="font-family: Arial; font-size: 0.8rem; color: #666; margin-bottom: 20px;">Source: National Press Poll</p>
+            
+            <div class="poll-bar-wrap">
+                <div class="poll-label"><span>Administration</span> <span>52%</span></div>
+                <div class="bar-container"><div class="bar-fill" style="width: 52%;"></div></div>
+            </div>
+
+            <div class="poll-bar-wrap">
+                <div class="poll-label"><span>Opposition</span> <span>38%</span></div>
+                <div class="bar-container"><div class="bar-fill" style="width: 38%; background:var(--alert-red);"></div></div>
+            </div>
+
+            <div class="poll-bar-wrap">
+                <div class="poll-label"><span>Neutral</span> <span>10%</span></div>
+                <div class="bar-container"><div class="bar-fill" style="width: 10%; background:#999;"></div></div>
+            </div>
+        </aside>
+    </div>
+
+</body>
+</html>

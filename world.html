@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World News - The Daily Pulse</title>
+    <style>
+        :root {
+            --accent: #2980b9;
+            --text: #2c3e50;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        /* World News Header */
+        .world-header {
+            background: #1a1a1a;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .world-header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+
+        .back-home {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .back-home:hover { color: white; }
+
+        /* Navigation for Regions */
+        .region-bar {
+            background: #f8f9fa;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+        }
+
+        .region-bar a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #666;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        /* Content Grid */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+        }
+
+        .main-article img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .main-article h2 {
+            font-size: 2.2rem;
+            margin: 20px 0;
+        }
+
+        .article-meta {
+            color: var(--accent);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        /* Sidebar - News Feed */
+        .feed-title {
+            border-bottom: 2px solid #000;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        .feed-item {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .feed-item h4 {
+            margin: 5px 0;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+
+        .feed-item h4:hover { color: var(--accent); }
+
+        .time { font-size: 0.75rem; color: #999; }
+
+        @media (max-width: 768px) {
+            .container { grid-template-columns: 1fr; }
+        }
+        .world-header h2{
+            font-family: 'Georgia', serif; ;
+        }
+        .world-header h1{
+            font-family: 'Georgia', serif; 
+        }
+    </style>
+</head>
+<body>
+
+    <header class="world-header">
+        <a href="index.html" class="back-home">← Back to Home</a>
+        <h1>The Daily Pulse</h1>
+        <h1>World News</h1>
+    </header>
+
+   
+
+    <div class="container">
+        <section>
+            <article class="main-article">
+                <span class="article-meta">International Relations</span>
+                <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=800&q=80" alt="United Nations">
+                <h2>Global Climate Summit: 2026 Targets Outlined in New Treaty</h2>
+                <p>Delegates from 195 nations have reached a landmark agreement in Geneva, establishing a unified carbon credit system designed to accelerate the transition to green energy in developing nations...</p>
+                <p>The treaty, known as the 2026 Accord, focuses on immediate infrastructure shifts and provides a roadmap for sustainable city development across the Southern Hemisphere.</p>
+            </article>
+        </section>
+
+        <aside>
+            <h3 class="feed-title">Latest Updates</h3>
+            
+            <div class="feed-item">
+                <span class="time">15 MIN AGO</span>
+                <h4>Tokyo: Nikkei Index hits record high amid tech surge</h4>
+            </div>
+
+            <div class="feed-item">
+                <span class="time">1 HOUR AGO</span>
+                <h4>London: Major breakthrough in cross-channel trade talks</h4>
+            </div>
+
+            <div class="feed-item">
+                <span class="time">3 HOURS AGO</span>
+                <h4>Cairo: New archaeological site discovered in Giza</h4>
+            </div>
+
+            <div class="feed-item">
+                <span class="time">4 HOURS AGO</span>
+                <h4>Rio: Festival preparations begin under new safety guidelines</h4>
+            </div>
+        </aside>
+    </div>
+
+</body>
+</html>
